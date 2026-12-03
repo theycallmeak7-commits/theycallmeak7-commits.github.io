@@ -328,6 +328,19 @@ a.sec-contact__value:hover {
   text-underline-offset: 3px;
 }
 
+/* ---------- Footer contact details: text, not headings ---------- */
+.footer-contact-line {
+  font-family: var(--at-ff-body);
+  font-size: 20px;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+.footer-hours-value {
+  font-size: 24px;
+  line-height: 1.2;
+}
+
 /* ---------- Offcanvas social: text links ---------- */
 .at-offcanvas-social__link span {
   display: inline-block;
