@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://theycallmeak7-commits.github.io/sitemap.xml

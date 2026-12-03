@@ -1,0 +1,374 @@
+/* =========================================================
+   Adeel Khan — portfolio overrides
+   Keeps the Orisa / portfolio-details-6 layout intact.
+   ========================================================= */
+
+:root {
+  --portfolio-max-name: 210px;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+#top,
+#profile,
+#experience,
+#portfolio,
+#contact,
+[id^="experience-"] {
+  scroll-margin-top: 32px;
+}
+
+/* ---------- Brand mark (replaces the template logo image) ---------- */
+.brand-mark {
+  font-family: var(--at-ff-heading);
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1;
+  letter-spacing: -0.045em;
+  color: var(--at-neutral-950);
+  white-space: nowrap;
+}
+
+.brand-mark__dot {
+  color: var(--at-theme-primary);
+}
+
+.brand-mark--light {
+  color: #f2f2f2;
+}
+
+.at-offcanvas-logo .brand-mark {
+  font-size: 22px;
+}
+
+/* ---------- Hero: fit the full name inside the editorial title ---------- */
+.sec-1-portfolio-details-6__title--name {
+  font-size: clamp(56px, 13vw, var(--portfolio-max-name));
+  letter-spacing: -0.06em;
+  white-space: nowrap;
+}
+
+/* ---------- Structured experience list ---------- */
+.sec-experience__item {
+  padding: 18px 0;
+  border-top: 1px solid var(--at-neutral-100);
+}
+
+.sec-experience__item:last-child {
+  border-bottom: 1px solid var(--at-neutral-100);
+}
+
+.sec-experience__head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 4px;
+}
+
+.sec-experience__company {
+  font-family: var(--at-ff-heading);
+  font-size: 17px;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  color: var(--at-neutral-950);
+}
+
+.sec-experience__period {
+  flex-shrink: 0;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--at-neutral-500);
+}
+
+.sec-experience__role {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--at-neutral-950);
+}
+
+.sec-experience__desc {
+  font-size: 14px;
+  line-height: 1.55;
+  color: var(--at-neutral-500);
+}
+
+/* ---------- Floating menu button: keep it off the contact details ---------- */
+.hamburger-open-btn {
+  transition: opacity 0.3s ease, visibility 0.3s ease, transform 0.3s ease;
+}
+
+.hamburger-open-btn.is-hidden {
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+  transform: translateY(-8px) !important;
+}
+
+/* Offcanvas menu should be readable immediately when it opens. */
+.at-offcanvas-2-area.menu-open .at-offcanvas-menu,
+.at-offcanvas-2-area.menu-open .at-offcanvas-menu a {
+  opacity: 1 !important;
+}
+
+/* ---------- Profile bento: typographic stat cells ---------- */
+.sec-3-portfolio-details-3__cell img {
+  filter: grayscale(1) contrast(1.04);
+  transition: filter 0.6s ease, transform 0.8s ease;
+}
+
+.sec-3-portfolio-details-3__cell:hover img {
+  filter: grayscale(0) contrast(1.02);
+  transform: scale(1.04);
+}
+
+.sec-3-portfolio-details-3__cell--stat {
+  display: flex;
+  align-items: flex-end;
+  padding: 24px;
+  background: var(--at-neutral-950);
+  color: var(--at-neutral-0);
+}
+
+.sec-3-portfolio-details-3__stat-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sec-3-portfolio-details-3__stat-value {
+  font-family: var(--at-ff-heading);
+  font-size: clamp(36px, 3.6vw, 62px);
+  font-weight: 500;
+  line-height: 0.92;
+  letter-spacing: -0.06em;
+}
+
+.sec-3-portfolio-details-3__stat-label {
+  max-width: 160px;
+  font-size: 11px;
+  line-height: 1.35;
+  letter-spacing: 0.09em;
+  text-transform: uppercase;
+  color: var(--at-neutral-300);
+}
+
+/* ---------- Quote: keep the portrait as a quiet background ---------- */
+.sec-5-portfolio-details-3__image {
+  filter: grayscale(1) contrast(1.08) brightness(0.82);
+}
+
+.sec-5-portfolio-details-3__veil {
+  background: rgba(15, 15, 15, 0.68);
+}
+
+/* ---------- Selected work: typographic covers instead of more images ---------- */
+.sec-8-portfolio-details-3__thumb--text {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--at-neutral-950);
+  color: var(--at-neutral-0);
+}
+
+.sec-8-portfolio-details-3__thumb-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  text-align: center;
+}
+
+.sec-8-portfolio-details-3__thumb-value {
+  font-family: var(--at-ff-heading);
+  font-size: clamp(58px, 7vw, 104px);
+  font-weight: 500;
+  line-height: 0.88;
+  letter-spacing: -0.065em;
+}
+
+.sec-8-portfolio-details-3__thumb-label {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--at-neutral-300);
+}
+
+.sec-8-portfolio-details-3__card {
+  cursor: default;
+}
+
+.sec-8-portfolio-details-3__card:hover {
+  transform: translateY(-4px);
+}
+
+/* ---------- Contact ---------- */
+.sec-contact {
+  background-color: var(--at-neutral-0);
+}
+
+.sec-contact__eyebrow {
+  color: var(--at-neutral-950);
+}
+
+.sec-contact__plus {
+  width: 14px;
+  height: 14px;
+  position: relative;
+  display: inline-block;
+}
+
+.sec-contact__plus::before,
+.sec-contact__plus::after {
+  content: "";
+  position: absolute;
+  background: currentColor;
+}
+
+.sec-contact__plus::before {
+  top: 50%;
+  left: 0;
+  width: 100%;
+  height: 1.5px;
+  transform: translateY(-50%);
+}
+
+.sec-contact__plus::after {
+  left: 50%;
+  top: 0;
+  width: 1.5px;
+  height: 100%;
+  transform: translateX(-50%);
+}
+
+.sec-contact__title {
+  letter-spacing: -0.04em;
+  line-height: 1.15;
+}
+
+.sec-contact__btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 14px 24px;
+  border: 1px solid var(--at-neutral-300);
+  border-radius: 999px;
+  color: var(--at-neutral-950);
+  font-size: 15px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.35s ease, background-color 0.35s ease, border-color 0.35s ease, color 0.35s ease;
+}
+
+.sec-contact__btn svg {
+  transition: transform 0.35s ease;
+}
+
+.sec-contact__btn:hover {
+  color: var(--at-neutral-950);
+  border-color: var(--at-neutral-950);
+  transform: translateY(-2px);
+}
+
+.sec-contact__btn:hover svg {
+  transform: translate(3px, -3px);
+}
+
+.sec-contact__btn--primary {
+  background: var(--at-neutral-950);
+  border-color: var(--at-neutral-950);
+  color: var(--at-neutral-0);
+}
+
+.sec-contact__btn--primary:hover {
+  background: var(--at-neutral-900);
+  border-color: var(--at-neutral-900);
+  color: var(--at-neutral-0);
+}
+
+.sec-contact__list li {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 15px 0;
+  border-top: 1px solid var(--at-neutral-100);
+}
+
+.sec-contact__list li:last-child {
+  border-bottom: 1px solid var(--at-neutral-100);
+}
+
+.sec-contact__label {
+  flex-shrink: 0;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--at-neutral-500);
+}
+
+.sec-contact__value {
+  font-size: 15px;
+  line-height: 1.45;
+  color: var(--at-neutral-950);
+  text-align: right;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+a.sec-contact__value:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* ---------- Offcanvas social: text links ---------- */
+.at-offcanvas-social__link span {
+  display: inline-block;
+}
+
+/* ---------- Small screens ---------- */
+@media (max-width: 991px) {
+  .sec-3-portfolio-details-3__cell--stat {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .sec-3-portfolio-details-3__cell--large img {
+    object-position: center 6% !important;
+  }
+}
+
+@media (max-width: 574.98px) {
+  .sec-1-portfolio-details-6__title--name {
+    font-size: clamp(48px, 14.5vw, 72px);
+  }
+
+  .sec-3-portfolio-details-3__cell--stat {
+    padding: 14px;
+  }
+
+  .sec-3-portfolio-details-3__stat-value {
+    font-size: 38px;
+  }
+
+  .sec-3-portfolio-details-3__stat-label {
+    font-size: 9px;
+  }
+
+  .sec-contact__list li {
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .sec-contact__value {
+    text-align: left;
+  }
+}
